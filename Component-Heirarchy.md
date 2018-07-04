@@ -18,8 +18,12 @@ state: location
 		
 # request form		
 ## components:		
-### reservation dropdowns container + reservation dropdowns	
-state: party info
+### Date dropdowns container + date dropdowns	
+state: date
+### Time dropdowns container + time dropdowns	
+state: time
+### Party number dropdowns container + party number dropdowns	
+state: party number
 ### search form container + search form	
 state: search
 		
