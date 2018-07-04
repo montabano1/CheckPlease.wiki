@@ -1,4 +1,4 @@
-# Functional Component Heirarchy		
+> # Functional Component Heirarchy		
 		
 * root		
     * app		
