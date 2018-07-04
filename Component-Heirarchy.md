@@ -30,3 +30,7 @@ state: recommendations
 state: location
 ### cusines container + cuisines 	
 state: location
+
+# results page
+### results container
+state: location, cuisine, time, date, ppl
