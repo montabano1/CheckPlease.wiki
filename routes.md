@@ -16,6 +16,7 @@ _API endpoints_
 ## **AVAILABILITIES**
 ### GET /api/restaurants/restaurant_id/availabilities - returns availabilities of a specific restaurant
 ### POST /api/restaurants/restaurant_id/availabilities - creates an availability
+### GET /api/availabilities - returns all availabilites
 
 ## **SESSION**
 ### POST /api/session - log in
