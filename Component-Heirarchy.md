@@ -1,4 +1,4 @@
-> # Functional Component Heirarchy		
+# Functional Component Heirarchy		
 		
 * root		
     * app		
@@ -34,3 +34,5 @@ state: location
 # results page
 ### results container
 state: location, cuisine, time, date, ppl
+
+![](https://imgur.com/a/CF7DWT8)> 
