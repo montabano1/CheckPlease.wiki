@@ -27,6 +27,9 @@ _API endpoints_
 ### POST /api/reservations - creates a reservation
 ### DELETE /api/chirps/:id - remove a reservation
 
+##**RESULTS**
+### GET /api/results - returns results index
+
 
 ## **FRONTEND ROUTES**
 / - splash page
