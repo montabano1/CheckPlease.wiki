@@ -15,6 +15,7 @@
 ### -Image_url  ----- string
 ### -Description  ----- string
 ### -location     ----- string
+### -cuisine ----- string
 **index on name, unique:true
 
 # Availabilities
