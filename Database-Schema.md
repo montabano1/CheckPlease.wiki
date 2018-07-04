@@ -5,4 +5,5 @@ Users
 
 Restaurants
 -Name
+-Description
 -Availabilities
