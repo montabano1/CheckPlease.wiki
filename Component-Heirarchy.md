@@ -4,7 +4,8 @@
     * app		
         * nav bar		
         * request form		
-        * main page		
+        * main page
+        * results page		
         * footers		
 		
 # navbar		
@@ -35,4 +36,5 @@ state: location
 ### results container
 state: location, cuisine, time, date, ppl
 
-![](https://imgur.com/a/CF7DWT8)> 
+![](https://imgur.com/a/CF7DWT8)
+ 
