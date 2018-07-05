@@ -59,3 +59,20 @@
 
 **index on user_id, foreign key
 **index on restaurant_id, foreign key
+
+# Images
+|column name| Data type | details| 
+|-----------|-----------|--------|
+|id |integer|not null, primary key
+
+# Restaurant Images JOIN TABLE
+|column name| Data type | details| 
+|-----------|-----------|--------|
+|id |integer|not null, primary key
+|restaurant_id| integer| not null
+|image_id| integer| not null
+
+**index on image_id, foreign key
+**index on restaurant_id, foreign key
+
+
