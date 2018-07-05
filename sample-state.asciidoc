@@ -35,7 +35,8 @@
     searchForm: ["search body cannot be blank"],
  },
     
- session: { session_token: h1h231h 
+ session: { 
+    session_token: h1h231h 
  }
 }
     
