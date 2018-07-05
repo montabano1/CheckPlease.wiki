@@ -1,3 +1,4 @@
+```
 # Routes
 
 **# HTML**
@@ -14,9 +15,8 @@ _API endpoints_
 ### POST /api/restaurants - create a restaurant
 
 ## **AVAILABILITIES**
-### GET /api/restaurants/restaurant_id/availabilities - returns availabilities of a specific restaurant
-### POST /api/restaurants/restaurant_id/availabilities - creates an availability
-### GET /api/availabilities - returns all availabilites
+### GET /api/restaurants/:restaurant_id/availabilities - returns availabilities of a specific restaurant
+### POST /api/restaurants/:restaurant_id/availabilities - creates an availability
 
 ## **SESSION**
 ### POST /api/session - log in
@@ -27,8 +27,9 @@ _API endpoints_
 ### POST /api/reservations - creates a reservation
 ### DELETE /api/chirps/:id - remove a reservation
 
-##**RESULTS**
-### GET /api/results - returns results index
+## **RATINGS**
+### POST /api/restaurants/:restaurant_id/ratings
+### POST /api/restaurants/:restaurant_id/ratings/:id
 
 
 ## **FRONTEND ROUTES**
