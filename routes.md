@@ -4,19 +4,18 @@
 **# HTML**
 ### GET / StaticPagesController#root
 
-
 _API endpoints_
 ##** USERS**
-### GET /api/users - returns the user information of history, upcoming reservations, points
 ### POST /api/users - sign up
 
 ## **RESTAURANTS**
 ### GET /api/restaurants - returns the restaurant information of description, location and reservations
 ### POST /api/restaurants - create a restaurant
 
-## **AVAILABILITIES**
-### GET /api/restaurants/:restaurant_id/availabilities - returns availabilities of a specific restaurant
+## **AVAILABILITIES*
+### GET /api/restaurants/:restaurant_id/availabilities/ - returns relevant availabilities of a specific restaurant
 ### POST /api/restaurants/:restaurant_id/availabilities - creates an availability
+### DELETE /api/restaurants/:restaurant_id/availabilities/:id - deletes an availability
 
 ## **SESSION**
 ### POST /api/session - log in
@@ -29,7 +28,9 @@ _API endpoints_
 
 ## **RATINGS**
 ### POST /api/restaurants/:restaurant_id/ratings
-### POST /api/restaurants/:restaurant_id/ratings/:id
+### GET /api/restaurants/:restaurant_id/ratings/:id
+### DELETE /api/restaurants/:restaurant_id/ratings/:id
+### PATCH /api/restaurants/:restaurant_id/ratings/:id
 
 
 ## **FRONTEND ROUTES**
