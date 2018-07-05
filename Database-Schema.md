@@ -21,6 +21,7 @@
 |Description|string
 |location|string|not null
 |cuisine|string
+|price|integer|not null
 
 **index on name, unique:true
 
@@ -41,6 +42,7 @@
 |id |integer|not null, primary key
 |user_id|integer| not null
 |availability_id|integer| not null
+|timestamps|
 
 **index on user_id, foreign key
 **index on availability_id, foreign key
