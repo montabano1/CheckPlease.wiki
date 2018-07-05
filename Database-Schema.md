@@ -22,6 +22,7 @@
 |location|string|not null
 |cuisine|string
 |price|integer|not null
+|menu_url|string|
 
 **index on name, unique:true
 
