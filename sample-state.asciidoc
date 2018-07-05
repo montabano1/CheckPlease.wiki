@@ -8,7 +8,8 @@
          session_token: h1h231h, 
          points: 500,
          reservationIds: [1, 5, 6]
-         last5rezIds: [1, 5, 6, 7, 8]
+         restaurantHistory: [1, 5, 6, 7, 8, 21]
+         favoriteRIds: [7, 21]
        }
        2: {...}
      }
@@ -20,6 +21,8 @@
           Description: golden arcs
           Location: 8507 queens blvd, Elmhurst, NY 11373
           Cuisine: Fast food
+          Average Rating: 4.7
+          ReviewIds [2, 3, 5]
           AvailabilitiesIds [1, 3, 5, 6, 8]
           }
         2: {...}
