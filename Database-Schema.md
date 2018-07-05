@@ -1,33 +1,46 @@
 # Users
-### -id        ----- integer, not null, primary key
-### -Username  ----- string
-### -email     ----- string
-### -password_digest----- string
-### -session_token ----- string
-### -Points  ------- integer
-### -timestamps
+|column name| Data type | details| 
+|-----------|-----------|--------|
+| id | integer| not null, primary key|
+|Username|string| not null
+|email|string| not null
+|password_digest|string|not null
+|session_token|string|
+|Points|integer
+|timestamps|
+
 **index on username, unique:true
 **index on password_digest, unique:true
 
 # Restaurants
-### -id        ----- integer, not null, primary key      
-### -Name      ----- string
-### -Image_url  ----- string
-### -Description  ----- string
-### -location     ----- string
-### -cuisine ----- string
+|column name| Data type | details| 
+|-----------|-----------|--------|
+|id|integer|not null, primary key      
+|Name|string|not null
+|Image_url|string
+|Description|string
+|location|string|not null
+|cuisine|string
+
 **index on name, unique:true
 
 # Availabilities
-### -id        ----- integer, not null, primary key
-### -restaurant_id ----- integer
-### -time        ----- string
-### -max amount of ppl ----- integer
+|column name| Data type | details| 
+|-----------|-----------|--------|
+|id|integer|not null, primary key
+|restaurant_id|integer|not null
+|time|time|not null
+|maxppl|integer
+|taken|boolean
+
 **index on restaurant_id, foreign key
 
 # Reservations - JOIN TABLE
-### -id        ----- integer, not null, primary key
-### -user_id         -----integer
-### -availability_id -----integer
+|column name| Data type | details| 
+|-----------|-----------|--------|
+|id |integer|not null, primary key
+|user_id|integer| not null
+|availability_id|integer| not null
+
 **index on user_id, foreign key
 **index on availability_id, foreign key
