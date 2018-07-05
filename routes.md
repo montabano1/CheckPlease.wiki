@@ -26,11 +26,11 @@ _API endpoints_
 ### POST /api/reservations - creates a reservation
 ### DELETE /api/chirps/:id - remove a reservation
 
-## **RATINGS**
-### POST /api/restaurants/:restaurant_id/ratings
-### GET /api/restaurants/:restaurant_id/ratings/:id
-### DELETE /api/restaurants/:restaurant_id/ratings/:id
-### PATCH /api/restaurants/:restaurant_id/ratings/:id
+## **REVIEWS**
+### POST /api/restaurants/:restaurant_id/reviews
+### GET /api/restaurants/:restaurant_id/reviews/:id
+### DELETE /api/restaurants/:restaurant_id/reviews/:id
+### PATCH /api/restaurants/:restaurant_id/reviews/:id
 
 
 ## **FRONTEND ROUTES**
