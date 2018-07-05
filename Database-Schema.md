@@ -44,3 +44,15 @@
 
 **index on user_id, foreign key
 **index on availability_id, foreign key
+
+# Reviews 
+|column name| Data type | details| 
+|-----------|-----------|--------|
+|id |integer|not null, primary key
+|user_id|integer| not null
+|restaurant_id|integer| not null
+|review body| text| 
+|review stars| integer| not null
+
+**index on user_id, foreign key
+**index on restaurant_id, foreign key
