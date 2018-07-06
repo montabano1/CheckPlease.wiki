@@ -33,7 +33,7 @@ state: location
 state: location
 
 
-![main page view](https://imgur.com/a/RZF4HoQ)
+![main page view](https://imgur.com/a/RZF4HoQ.png)
 
 ![containers](https://imgur.com/a/fOIn5T3)
 
