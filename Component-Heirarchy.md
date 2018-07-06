@@ -27,15 +27,21 @@ state: search
 # main page		
 ### recommendation container + recommendations 	
 state: recommendations
-### location recomendations container + location recommendations	
+### reservations container + reservations
 state: location
 ### cusines container + cuisines 	
 state: location
+
+[containers](https://imgur.com/a/fOIn5T3)
 
 # results page
 ### results container
 state: location, cuisine, time, date, ppl
 
-![](https://imgur.com/a/CF7DWT8)
-[my pic](https://imgur.com/a/CF7DWT8)
+[Search view](https://imgur.com/a/YVOS9Un)
+
+
+# restaurant view
+
+[Restaurant View](https://imgur.com/a/dpcm3CI)
  
