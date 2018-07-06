@@ -32,6 +32,8 @@ state: location
 ### cusines container + cuisines 	
 state: location
 
+[main page view](https://imgur.com/a/RZF4HoQ)
+
 [containers](https://imgur.com/a/fOIn5T3)
 
 # results page
