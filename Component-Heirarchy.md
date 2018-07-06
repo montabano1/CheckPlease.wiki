@@ -32,18 +32,19 @@ state: location
 ### cusines container + cuisines 	
 state: location
 
-[main page view](https://imgur.com/a/RZF4HoQ)
 
-[containers](https://imgur.com/a/fOIn5T3)
+![main page view](https://imgur.com/a/RZF4HoQ)
+
+![containers](https://imgur.com/a/fOIn5T3)
 
 # results page
 ### results container
 state: location, cuisine, time, date, ppl
 
-[Search view](https://imgur.com/a/YVOS9Un)
+![Search view](https://imgur.com/a/YVOS9Un)
 
 
 # restaurant view
 
-[Restaurant View](https://imgur.com/a/dpcm3CI)
+![Restaurant View](https://imgur.com/a/dpcm3CI)
  
