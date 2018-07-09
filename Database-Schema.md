@@ -17,7 +17,6 @@
 |-----------|-----------|--------|
 |id|integer|not null, primary key      
 |Name|string|not null
-|Image_url|string
 |Description|string
 |location|string|not null
 |cuisine|string
