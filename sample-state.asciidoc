@@ -2,18 +2,18 @@
 { entities: {
     Users: {
        1: {
-         username: monte, 
-         email: montabano1@gmail.com, 
-         password_digest: 23232323,
-         session_token: h1h231h, 
+         username: 'monte', 
+         email: 'montabano1@gmail.com', 
+         password_digest: '23232323',
+         session_token: 'h1h231h', 
          points: 500,
          reservationIds: [1, 5, 6]
          restaurantHistory: [1, 5, 6, 7, 8, 21]
          favoriteRIds: [7, 21]
-         desired_location: Queens
+         desired_location: 'Queens'
          ppl: 4
          desired_time: 7:30
-         desired_cuisine: Fast food
+         desired_cuisine: 'Fast food'
          desired_price: null
        }
        2: {...}
@@ -21,13 +21,12 @@
     
      Restaurants: {
         1: {
-          Name: McDowells
-          ImageUrl : mcdowells.com/image234
-          Description: golden arcs
-          Location: 8507 queens blvd, Elmhurst, NY 11373
-          Cuisine: Fast food
+          Name: 'McDowells'
+          Description: 'golden arcs'
+          Location: '8507 queens blvd, Elmhurst, NY 11373'
+          Cuisine: 'Fast food'
           Price: 1
-          Menu_url: menus.com/3
+          Menu_url: 'menus.com/3'
           Average Rating: 4.7
           ReviewIds [2, 3, 5]
           AvailabilitiesIds [1, 3, 5, 6, 8]
@@ -47,7 +46,7 @@
  },
     
  session: { 
-    session_token: h1h231h 
+    session_token: 'h1h231h' 
  }
 }
     
