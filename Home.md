@@ -1,1 +1,1 @@
-Welcome to the dinomate wiki!
+Welcome to the CheckPlease wiki!
